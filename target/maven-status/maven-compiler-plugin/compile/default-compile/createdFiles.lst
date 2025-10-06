@@ -1,0 +1,7 @@
+com\example\apifestivo\ApifestivoApplication.class
+com\example\apifestivo\domain\Pais.class
+com\example\apifestivo\domain\TipoFestivo.class
+com\example\apifestivo\repository\FestivoRepository.class
+com\example\apifestivo\repository\PaisRepository.class
+com\example\apifestivo\repository\TipoFestivoRepository.class
+com\example\apifestivo\domain\Festivo.class
